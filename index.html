@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Minimal Shop</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="nav-fixed">
+    <div class="nav-inner">
+      <a class="logo" href="index.html">Minimal Shop</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#shop">Shop</a>
+        <a href="cart.html">Cart <span id="cart-count" class="cart-count">0</span></a>
+        <a href="admin.html">Admin</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>Clean, Modern Apparel</h1>
+        <p class="lead">T-shirts and hoodies with a minimalist design.</p>
+        <a class="btn" href="#shop">Shop Now</a>
+      </div>
+    </section>
+
+    <section id="shop" class="products section">
+      <div class="container">
+        <h2 class="section-title">Shop</h2>
+        <div id="product-grid" class="product-grid"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Questions? Email hello@minimalshop.example</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Minimal Shop</div>
+  </footer>
+</body>
+</html>
